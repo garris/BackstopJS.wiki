@@ -3,7 +3,7 @@ This is a bullet list of priority tasks.  Definition to come when I have some ti
 - Update docs for helpers
 - Update docs for backstop approve --filter
 - ~backstop approve --filter feature~
-- add local install/running (via bin dir) to docs
+- add local install/running (via bin dir) to docs including file loading, customs file loading and config passing
 - remove lagacyMode feature
 - add local & global run test to travis script
 - properly escape quotes on all config props
